@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>JieFlow</string>
+<key>CFBundleDisplayName</key><string>界流 · JieFlow</string>
+<key>CFBundleExecutable</key><string>JieFlow</string>
+<key>CFBundleIdentifier</key><string>local.jieflow.mac</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>5</string>
+<key>CFBundleShortVersionString</key><string>0.5.0</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>CFBundleIconFile</key><string>JieFlow</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>CFBundleDevelopmentRegion</key><string>zh-Hans</string>
+<key>NSLocalNetworkUsageDescription</key><string>连接你选择的本地代理节点。</string>
+</dict></plist>

@@ -1,0 +1,15 @@
+.build/
+*.app/
+.DS_Store
+*.dmg
+*.zip
+*.log
+.env*
+*.pem
+*.key
+*.p12
+*.sqlite*
+library.json
+restore.json
+inspector.json
+session-*/
